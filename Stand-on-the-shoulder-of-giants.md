@@ -5,6 +5,8 @@ A lot of good stuff are used in this project, not only wonderful controls, but a
 
 ## Tools
 * [Forever](https://github.com/foreverjs/forever) - A simple CLI tool for ensuring that a given script runs continuously
+* [bower](https://bower.io/) - A package manager for the web
+* [Grunt](http://gruntjs.com/) - The JavaScript Task Runner
 * [Yeoman](http://yeoman.io) - The Web's scaffolding tool for modern Webapps  
 This project is initialized from [express generator](https://github.com/petecoop/generator-express) by below command  
 `yo express`
@@ -12,12 +14,16 @@ This project is initialized from [express generator](https://github.com/petecoop
 ## npm packages 
 * [wechat common library](https://www.npmjs.com/package/wechat)
 * [wechat API library](https://www.npmjs.com/package/wechat-api)
+* [Passport](http://passportjs.org/) - Simple, unobtrusive authentication for Node.js
 
 ## JavaScript components
 * [Date time picker](http://eonasdan.github.io/bootstrap-datetimepicker/)
 * [table](http://bootstrap-table.wenzhixin.net.cn/)
 * [datetime util - Moment](http://momentjs.com/)
 * [Popup dialog - Bootbox](http://bootboxjs.com/)
+
+## Database
+* [MongoDB](https://www.mongodb.com/)
 
 ## Map
 * [Baidu map name card](http://api.map.baidu.com/mapCard/)
