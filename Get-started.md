@@ -11,3 +11,6 @@ npm install
 bower install
 grunt
 ```
+
+## Production model
+TODO
