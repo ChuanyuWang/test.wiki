@@ -1,0 +1,23 @@
+A lot of good stuff are used in this project, not only wonderful controls, but also impressive framework.
+
+## Framework
+* [ExpressJS](http://expressjs.com/) - Fast, unopinionated, minimalist web framework for Node.js
+
+## Tools
+* [Forever](https://github.com/foreverjs/forever) - A simple CLI tool for ensuring that a given script runs continuously
+* [Yeoman](http://yeoman.io) - The Web's scaffolding tool for modern Webapps  
+This project is initialized from [express generator](https://github.com/petecoop/generator-express) by below command  
+`yo express`
+
+## npm packages 
+* [wechat common library](https://www.npmjs.com/package/wechat)
+* [wechat API library](https://www.npmjs.com/package/wechat-api)
+
+## JavaScript components
+* [Date time picker](http://eonasdan.github.io/bootstrap-datetimepicker/)
+* [table](http://bootstrap-table.wenzhixin.net.cn/)
+* [datetime util - Moment](http://momentjs.com/)
+* [Popup dialog - Bootbox](http://bootboxjs.com/)
+
+## Map
+* [Baidu map name card](http://api.map.baidu.com/mapCard/)
