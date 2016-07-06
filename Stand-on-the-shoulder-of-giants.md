@@ -21,3 +21,9 @@ This project is initialized from [express generator](https://github.com/petecoop
 
 ## Map
 * [Baidu map name card](http://api.map.baidu.com/mapCard/)
+
+## CDN
+* http://www.bootcdn.cn/
+* http://cdn.code.baidu.com/
+* http://libs.useso.com/
+* http://lib.sinaapp.com/
