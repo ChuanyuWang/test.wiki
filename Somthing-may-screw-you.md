@@ -8,3 +8,21 @@ to make node process listen port < 1024 for normal user on Linux, refer to  [lin
 
 ### How to fix the 404 error of `GET /apple-touch-icon.png` on iOS
 When adding a shortcut on home screen it may cause this error, more refer to [link](https://developer.apple.com/library/ios/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html)
+
+### How to query documents where array size is greater than 1
+In mongoDB, `$size` does not accept a range of value. See [link](http://docs.mongodb.org/manual/reference/operator/query/size/)
+Here is some work around, refer to (link)[http://stackoverflow.com/questions/7811163/query-for-documents-where-array-size-is-greater-than-1]  
+E.g.
+```
+> db.test.save({})
+> db.test.save({name: []})
+> db.test.save({name: ['George']})
+> db.test.save({name: ['George', 'Raymond']})
+> db.test.save({name: ['George', 'Raymond', 'Richard']})
+> db.test.save({name: ['George', 'Raymond', 'Richard', 'Martin']})
+> db.test.find({$nor: [{name: {$exists: false}}, {name: {$size: 0}}, {name: {$size: 1}}]})
+{ "_id" : ObjectId("511907e3fb13145a3d2e225b"), "name" : [ "George", "Raymond" ] }
+{ "_id" : ObjectId("511907e3fb13145a3d2e225c"), "name" : [ "George", "Raymond", "Richard" ] }
+{ "_id" : ObjectId("511907e3fb13145a3d2e225d"), "name" : [ "George", "Raymond", "Richard", "Martin" ] }
+>
+```
