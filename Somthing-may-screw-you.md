@@ -10,9 +10,8 @@ to make node process listen port < 1024 for normal user on Linux, refer to  [lin
 When adding a shortcut on home screen it may cause this error, more refer to [link](https://developer.apple.com/library/ios/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html)
 
 ### How to query documents where array size is greater than 1
-In mongoDB, `$size` does not accept a range of value. See [link](http://docs.mongodb.org/manual/reference/operator/query/size/)
+In mongoDB, `$size` does not accept a range of value. See [link](http://docs.mongodb.org/manual/reference/operator/query/size/).  
 Here is some work around, refer to [link](http://stackoverflow.com/questions/7811163/query-for-documents-where-array-size-is-greater-than-1)  
-E.g.
 ```
 > db.test.save({})
 > db.test.save({name: []})
