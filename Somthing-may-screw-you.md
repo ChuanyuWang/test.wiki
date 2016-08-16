@@ -25,3 +25,6 @@ Here is some work around, refer to [link](http://stackoverflow.com/questions/781
 { "_id" : ObjectId("511907e3fb13145a3d2e225d"), "name" : [ "George", "Raymond", "Richard", "Martin" ] }
 >
 ```
+
+### How to backup MongoDB
+`$mongodump -h <host> -d <database> -u <user> -p <password> -o <path> --authenticationDatabase admin`
