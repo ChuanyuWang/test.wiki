@@ -15,6 +15,7 @@ This project is initialized from [express generator](https://github.com/petecoop
 * [wechat common library](https://www.npmjs.com/package/wechat)
 * [wechat API library](https://www.npmjs.com/package/wechat-api)
 * [Passport](http://passportjs.org/) - Simple, unobtrusive authentication for Node.js
+* [express-subdomain](https://www.npmjs.com/package/express-subdomain) - Simple and lightweight middleware to handle subdomains
 
 ## JavaScript components
 * [Bootstrap](http://getbootstrap.com/) - The most popular HTML, CSS, and JS framework for developing responsive, mobile first projects on the web.
