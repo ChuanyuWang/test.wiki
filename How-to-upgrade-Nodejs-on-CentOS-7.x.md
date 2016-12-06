@@ -7,3 +7,25 @@ Above two commands help a lot.
 - [Node.js Long-term Support Working Group](https://github.com/nodejs/LTS)
 - [Get yum to install a specific package version](https://www.zulius.com/how-to/yum-install-specific-package-version/)
 `yum list nodejs --showduplicates`
+
+E.g.
+```
+$yum list nodejs --showduplicates
+Installed Packages
+nodejs.x86_64                        1:4.4.7-2nodesource.el7.centos                         @nodesource
+Available Packages
+nodejs.x86_64                        4.4.5-1nodesource.el7.centos                           nodesource 
+nodejs.x86_64                        4.4.6-1nodesource.el7.centos                           nodesource 
+nodejs.x86_64                        1:4.4.7-1nodesource.el7.centos                         nodesource 
+nodejs.x86_64                        1:4.4.7-2nodesource.el7.centos                         nodesource 
+nodejs.x86_64                        1:4.5.0-1nodesource.el7.centos                         nodesource 
+nodejs.x86_64                        1:4.6.0-1nodesource.el7.centos                         nodesource 
+nodejs.x86_64                        1:4.6.1-1nodesource.el7.centos                         nodesource 
+nodejs.x86_64                        1:4.6.2-1nodesource.el7.centos                         nodesource 
+nodejs.x86_64                        1:6.9.1-1.el7                                          epel       
+$yum update nodejs-4.6.2
+Updated:
+  nodejs.x86_64 1:4.6.2-1nodesource.el7.centos                                                         
+
+Complete!
+```
