@@ -3,6 +3,27 @@ Input control has some special value which is supported by Apple on iOS, refer t
 Standard of input element, refer to [link](https://developers.whatwg.org/the-input-element.html)
 
 ### How to enable the port 80 on CentOS 7.x
+Error:  
+```
+[2016-12-06 22:26:14.459] [ERROR] console - Error: listen EACCES 0.0.0.0:443
+    at Object.exports._errnoException (util.js:911:11)
+    at exports._exceptionWithHostPort (util.js:934:20)
+    at Server._listen2 (net.js:1235:19)
+    at listen (net.js:1284:10)
+    at Server.listen (net.js:1380:5)
+    at Object.<anonymous> (/home/jenkins/workspace/deploy/bin/www:16:51)
+    at Module._compile (module.js:409:26)
+    at Object.Module._extensions..js (module.js:416:10)
+    at Module.load (module.js:343:32)
+    at Function.Module._load (module.js:300:12)
+    at Function._load (/usr/lib/node_modules/pm2/node_modules/pmx/lib/transaction.js:62:21)
+    at Object.<anonymous> (/usr/lib/node_modules/pm2/lib/ProcessContainerFork.js:52:21)
+    at Module._compile (module.js:409:26)
+    at Object.Module._extensions..js (module.js:416:10)
+    at Module.load (module.js:343:32)
+    at Function.Module._load (module.js:300:12)
+```
+Quick fix:  
 `setcap CAP_NET_BIND_SERVICE+eip /usr/bin/node`  
 to make node process listen port < 1024 for normal user on Linux, refer to  [link](http://stackoverflow.com/questions/413807/is-there-a-way-for-non-root-processes-to-bind-to-privileged-ports-1024-on-l/414258#414258)
 
