@@ -21,6 +21,7 @@ This project is initialized from [express generator](https://github.com/petecoop
 * [Bootstrap](http://getbootstrap.com/) - The most popular HTML, CSS, and JS framework for developing responsive, mobile first projects on the web.
 * [Date time picker](http://eonasdan.github.io/bootstrap-datetimepicker/)
 * [Date picker](https://github.com/uxsolutions/bootstrap-datepicker)
+* [X-editable elements](https://vitalets.github.io/x-editable/)
 * [Table](http://bootstrap-table.wenzhixin.net.cn/)
 * [Datetime util - Moment](http://momentjs.com/)
 * [Popup dialog - Bootbox](http://bootboxjs.com/)
