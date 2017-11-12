@@ -38,3 +38,8 @@ This project is initialized from [express generator](https://github.com/petecoop
 * http://cdn.code.baidu.com/
 * http://libs.useso.com/
 * http://lib.sinaapp.com/
+
+### Leverage Taobao registryto speed up download
+```
+npm install --registry=https://registry.npm.taobao.org
+```
