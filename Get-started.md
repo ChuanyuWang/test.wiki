@@ -23,3 +23,31 @@ grunt
 
 ## Production model
 TODO
+
+## Route hierarchy
+```
+index
+|-- /
+|-- /login
+|-- /logout
+|-- api
+|-- /admin
+|-- /bqsq
+|-- /mygirl
+|-- tenant
+    |-- /booking
+    |-- course
+        |-- /course
+        |-- /course/:courseID
+    |-- base
+        |-- /home
+        |-- /class/:classID
+        |-- /member
+        |-- /member/:memberID
+        |-- /opportunity
+        |-- /statistics
+        |-- /setting
+        |-- /mybooking
+        |-- /myreadbooks
+        |-- /trial
+```
