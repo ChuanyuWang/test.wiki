@@ -30,15 +30,15 @@ index
 |-- /
 |-- /login
 |-- /logout
-|-- api
+|-- /api
 |-- /admin
 |-- /bqsq
 |-- /mygirl
-|-- tenant
+|-- /tenant
     |-- /booking
-    |-- course
-        |-- /course
-        |-- /course/:courseID
+    |-- /course
+        |-- /
+        |-- /:courseID
     |-- base
         |-- /home
         |-- /class/:classID
