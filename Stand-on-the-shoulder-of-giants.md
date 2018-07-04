@@ -27,9 +27,9 @@ This project is initialized from [express generator](https://github.com/petecoop
 * [Datetime util - Moment](http://momentjs.com/)
 * [Popup dialog - Bootbox](http://bootboxjs.com/)
 * Vue tables
-** [vue-tables-2](https://www.npmjs.com/package/vue-tables-2)
-** [vue-easytable](https://www.npmjs.com/package/vue-easytable)
-** [vuetable-2](https://www.npmjs.com/package/vuetable-2)
+  * [vue-tables-2](https://www.npmjs.com/package/vue-tables-2)
+  * [vue-easytable](https://www.npmjs.com/package/vue-easytable)
+  * [vuetable-2](https://www.npmjs.com/package/vuetable-2)
 
 ## Database
 * [MongoDB](https://www.mongodb.com/)
