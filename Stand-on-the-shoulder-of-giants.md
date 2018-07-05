@@ -38,7 +38,10 @@ This project is initialized from [express generator](https://github.com/petecoop
 * [Baidu map name card](http://api.map.baidu.com/mapCard/)
 
 ## CDN
-* http://www.bootcdn.cn/
+* https://cdnjs.com/
+* https://www.staticfile.org/
+* https://docs.microsoft.com/en-us/aspnet/ajax/cdn/overview
+* http://www.bootcdn.cn/ (reject .cc .top)
 * http://cdn.code.baidu.com/
 * http://libs.useso.com/
 * http://lib.sinaapp.com/
