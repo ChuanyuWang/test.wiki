@@ -1,0 +1,32 @@
+Download Community version
+
+Install MongoDB as service on Windows, refer to [Start MongoDB Community Edition as a Windows Service](https://docs.mongodb.com/v3.6/tutorial/install-mongodb-on-windows/#start-mdb-edition-as-a-windows-service)
+
+Enable authorization in `mongod.cfg` file
+```
+systemLog:
+  destination: "file"
+  path: "c:\\data\\log\\mongod.log"
+storage:
+  dbPath: "c:\\data\\db"
+security:
+  authorization: "enabled"
+```
+execute `mongo` to create admin user. It's better to create another user to read and write database
+```
+use admin
+db.createUser(
+  {
+    user: "admin",
+    pwd: "pass",
+    roles: [ { role: "userAdminAnyDatabase", db: "admin" } ]
+  }
+)
+
+db.grantRolesToUser(
+    "admin",
+    [
+      { role: "readWrite", db: "config" }
+    ]
+)
+```
