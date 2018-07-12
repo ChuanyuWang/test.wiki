@@ -23,7 +23,7 @@ db.createUser(
   }
 )
 ```
-*Remember to exit* and re-login with `admin` again before next operations.
+**Remember to exit** and re-login with `admin` again before next operations.
 ```
 db.grantRolesToUser(
     "admin",
