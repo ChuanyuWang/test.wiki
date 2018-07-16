@@ -22,6 +22,7 @@ db.createUser(
     roles: [ { role: "userAdminAnyDatabase", db: "admin" } ]
   }
 )
+exit
 ```
 **Remember to exit** and re-login with `admin` again before next operations.
 ```
