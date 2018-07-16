@@ -30,7 +30,8 @@ db.auth("admin", "pass")
 db.grantRolesToUser(
     "admin",
     [
-      { role: "readWrite", db: "config" }
+      { role: "readWrite", db: "config" },
+      { role: "readWriteAnyDatabase", db: "admin" }
     ]
 )
 ```
