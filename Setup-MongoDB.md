@@ -25,6 +25,8 @@ db.createUser(
 ```
 **Remember to exit** and re-login with `admin` again before next operations.
 ```
+use admin
+db.auth("admin", "pass")
 db.grantRolesToUser(
     "admin",
     [
