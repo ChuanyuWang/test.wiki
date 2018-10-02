@@ -38,12 +38,15 @@ This project is initialized from [express generator](https://github.com/petecoop
 * [Baidu map name card](http://api.map.baidu.com/mapCard/)
 
 ## CDN
+[https://blog.skk.moe/post/public-cdn-in-diffrent-views/](Popular Free CDN in China)
 * https://cdnjs.com/
+* https://css.loli.net/
 * https://www.staticfile.org/
+* https://cdn.baomitu.com/ (75cdn)
+* https://www.jsdelivr.com/
+* https://unpkg.com/
 * https://docs.microsoft.com/en-us/aspnet/ajax/cdn/overview
-* http://www.bootcdn.cn/ (reject .cc .top)
-* http://cdn.code.baidu.com/
-* http://libs.useso.com/
+* -http://www.bootcdn.cn/- (reject .cc .top)
 * http://lib.sinaapp.com/
 
 ### Leverage Taobao registryto speed up download
