@@ -46,7 +46,7 @@ This project is initialized from [express generator](https://github.com/petecoop
 * https://www.jsdelivr.com/
 * https://unpkg.com/
 * https://docs.microsoft.com/en-us/aspnet/ajax/cdn/overview
-* -http://www.bootcdn.cn/- (reject .cc .top)
+* http://www.bootcdn.cn/ (reject .cc .top)
 * http://lib.sinaapp.com/
 
 ### Leverage Taobao registryto speed up download
