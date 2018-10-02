@@ -38,7 +38,7 @@ This project is initialized from [express generator](https://github.com/petecoop
 * [Baidu map name card](http://api.map.baidu.com/mapCard/)
 
 ## CDN
-[https://blog.skk.moe/post/public-cdn-in-diffrent-views/](Popular Free CDN in China)
+[Popular Free CDN in China](https://blog.skk.moe/post/public-cdn-in-diffrent-views/)
 * https://cdnjs.com/
 * https://css.loli.net/
 * https://www.staticfile.org/
