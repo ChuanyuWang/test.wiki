@@ -19,7 +19,7 @@ This project is initialized from [express generator](https://github.com/petecoop
 
 ## JavaScript components
 * [Bootstrap](http://getbootstrap.com/) - The most popular HTML, CSS, and JS framework for developing responsive, mobile first projects on the web.
-* [Date time picker](http://eonasdan.github.io/bootstrap-datetimepicker/)
+* [Date time picker](https://github.com/Eonasdan/bootstrap-datetimepicker)
 * [Date picker](https://github.com/uxsolutions/bootstrap-datepicker)
 * [Date/time picker](http://www.malot.fr/bootstrap-datetimepicker/) | [中文版](http://www.bootcss.com/p/bootstrap-datetimepicker/)
 * [X-editable elements](https://vitalets.github.io/x-editable/)
