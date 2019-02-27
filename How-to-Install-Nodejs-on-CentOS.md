@@ -1,4 +1,8 @@
-`yum list nodejs`   
+### Install nodejs
+Refer to [NodeSource Node.js Binary Distributions](https://github.com/nodesource/distributions)
+
+### Upgrade nodejs
+`yum list nodejs`
 `yum info nodejs`
 
 Above two commands help a lot.
