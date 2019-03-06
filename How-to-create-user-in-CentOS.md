@@ -1,5 +1,5 @@
 Disable password based login before create new user
-- Add the following in `etc\ssh\sshd_config` file
+- Add the following in `/etc/ssh/sshd_config` file
 ```
 ChallengeResponseAuthentication no
 PasswordAuthentication no
@@ -14,9 +14,9 @@ Steps to create new user, e.g. `jenkins`
 - Run `#adduser jenkins` as root user
 - Set password by `passwd jenkins`
 - Switch user by `su jenkins`
-- `mkdir ~\.ssh`
-- `touch ~\.ssh\authorized_keys`
-- Copy the public key into file `~\.ssh\authorized_keys`
+- `mkdir ~/.ssh`
+- `touch ~/.ssh/authorized_keys`
+- Copy the public key into file `~/.ssh/authorized_keys`
 - Change permission as below (<==important!!!)
 ```
 chmod 700 ~/.ssh
