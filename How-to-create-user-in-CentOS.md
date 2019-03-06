@@ -24,3 +24,4 @@ chmod 600 ~/.ssh/authorized_keys
 Tips:
 - Run `sudo -i` to test if current user could run `sudo`
 - Switch user by `su username`
+- Enable user with `sudo` command by `usermod -aG wheel newadmin`
