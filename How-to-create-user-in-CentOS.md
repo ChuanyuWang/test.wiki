@@ -1,5 +1,5 @@
 Disable password based login before create new user
-- Add the following in `/etc/ssh/sshd_config` file
+- Add the following lines in `/etc/ssh/sshd_config` file
 ```
 ChallengeResponseAuthentication no
 PasswordAuthentication no
