@@ -3,7 +3,6 @@ Disable password based login before create new user
 ```
 ChallengeResponseAuthentication no
 PasswordAuthentication no
-UsePAM no
 AuthenticationMethods publickey
 PermitEmptyPasswords no
 PubkeyAuthentication yes
