@@ -13,9 +13,14 @@ Steps to create new user, e.g. `jenkins`
 - Run `#adduser jenkins` as root user
 - Set password by `passwd jenkins`
 - Switch user by `su jenkins`
-
-
-
+- `mkdir ~\.ssh`
+- `touch ~\.ssh\authorized_keys`
+- copy the public key into file `~\.ssh\authorized_keys`
+- Change folder permission as below
+```
+chmod 700 ~/.ssh
+chmod 600 ~/.ssh/authorized_keys
+```
 Tips:
 - Run `sudo -i` to test if current user could run `sudo`
 - Switch user by `su username`
