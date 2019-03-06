@@ -1,0 +1,21 @@
+Disable password based login before create new user
+- Add the following in your sshd_config file
+```
+ChallengeResponseAuthentication no
+PasswordAuthentication no
+UsePAM no
+AuthenticationMethods publickey
+PermitEmptyPasswords no
+PubkeyAuthentication yes
+```
+
+Steps to create new user, e.g. `jenkins`
+- Run `#adduser jenkins` as root user
+- Set password by `passwd jenkins`
+- Switch user by `su jenkins`
+
+
+
+Tips:
+- Run `sudo -i` to test if current user could run `sudo`
+- Switch user by `su username`
