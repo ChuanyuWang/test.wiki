@@ -11,7 +11,7 @@ PubkeyAuthentication yes
 - Restart sshd service by `service sshd restart`
 
 Steps to create new user, e.g. `jenkins`
-- Run `#adduser jenkins` as root user
+- Run `adduser jenkins` as root user
 - Set password by `passwd jenkins`
 - Switch user by `su jenkins`
 - `mkdir ~/.ssh`
