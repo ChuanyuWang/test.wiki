@@ -16,7 +16,7 @@ Steps to create new user, e.g. `jenkins`
 - `mkdir ~\.ssh`
 - `touch ~\.ssh\authorized_keys`
 - copy the public key into file `~\.ssh\authorized_keys`
-- Change permission as below (so important!!!)
+- Change permission as below (<==important!!!)
 ```
 chmod 700 ~/.ssh
 chmod 600 ~/.ssh/authorized_keys
