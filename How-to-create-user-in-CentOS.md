@@ -15,7 +15,7 @@ Steps to create new user, e.g. `jenkins`
 - Switch user by `su jenkins`
 - `mkdir ~\.ssh`
 - `touch ~\.ssh\authorized_keys`
-- copy the public key into file `~\.ssh\authorized_keys`
+- Copy the public key into file `~\.ssh\authorized_keys`
 - Change permission as below (<==important!!!)
 ```
 chmod 700 ~/.ssh
