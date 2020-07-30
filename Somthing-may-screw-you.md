@@ -76,3 +76,7 @@ db.grantRolesToUser(
 ```
 * Run `mongostat` with above user
 `$mongostat -uh<host> -d <database> -u <user> -p <password> --authenticationDatabase admin`
+
+
+### Install pm2-logrotate
+Run command `pm2-logrotate` and update config by `pm2 set pm2-logrotate:rotateInterval '0 0 12 1 1 ? *'` (force to rotate log every year on Jan 1)
