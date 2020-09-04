@@ -11,3 +11,5 @@ Add `-Dfile.encoding=UTF-8` to file `jenkins.xml` as below, then restart Jenkins
 ```
 <arguments>-Xrs -Xmx256m -Dhudson.lifecycle=hudson.lifecycle.WindowsServiceLifecycle -jar "C:\Program Files\Jenkins\jenkins.war" -Dfile.encoding=UTF-8 --httpPort=8080 --webroot="%LocalAppData%\Jenkinswar"</arguments>
 ```
+
+In addtional, arguments `-XX:MaxPermSize` is removed since JAVA 8.
