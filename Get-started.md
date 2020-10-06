@@ -34,7 +34,7 @@ index
 |-- /admin
 |-- /bqsq
 |-- /mygirl
-|-- /tenant
+|-- /t/:tenant
     |-- /booking
     |-- /course
         |-- /
