@@ -50,6 +50,7 @@ This project is initialized from [express generator](https://github.com/petecoop
 * http://www.bootcdn.cn/ (reject .cc .top)
 * http://lib.sinaapp.com/
 * https://unpkg.com/
+* https://www.jsdelivr.com/
 
 ### Leverage Taobao registryto speed up download
 ```
