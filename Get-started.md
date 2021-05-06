@@ -18,11 +18,11 @@ module.exports = {
 ```
 npm install
 bower install
-grunt
+npm run dev
 ```
 
 ## Production model
-TODO
+npm run build
 
 ## Route hierarchy
 ```
