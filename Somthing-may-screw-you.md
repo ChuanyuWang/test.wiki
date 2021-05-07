@@ -46,37 +46,5 @@ Here is some work around, refer to [link](http://stackoverflow.com/questions/781
 { "_id" : ObjectId("511907e3fb13145a3d2e225d"), "name" : [ "George", "Raymond", "Richard", "Martin" ] }
 >
 ```
-
-### How to backup MongoDB
-`$mongodump -h <host> -d <database> -u <user> -p <password> -o <path> --authenticationDatabase admin`
-
-### How to run mongostat
-* [Create a Role to Run mongostat](https://docs.mongodb.com/manual/tutorial/manage-users-and-roles/#create-a-role-to-run-mongostat) as below
-```
-use admin
-db.createRole(
-   {
-     role: "mongostatRole",
-     privileges: [
-       { resource: { cluster: true }, actions: [ "serverStatus" ] }
-     ],
-     roles: []
-   }
-)
-```
-* Grant a user with above role
-```
-use admin
-db.grantRolesToUser(
-    "dbUser",
-    [
-      { role: "mongostatRole", db: "admin" }
-    ]
-)
-```
-* Run `mongostat` with above user
-`$mongostat -uh<host> -d <database> -u <user> -p <password> --authenticationDatabase admin`
-
-
 ### Install pm2-logrotate
 Run command `pm2-logrotate` and update config by `pm2 set pm2-logrotate:rotateInterval '0 0 12 1 1 ? *'` (force to rotate log every year on Jan 1)
