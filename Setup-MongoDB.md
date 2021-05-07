@@ -38,7 +38,7 @@ db.grantRolesToUser(
 )
 ```
 ### How to backup MongoDB
-$mongodump -h <host> -d <database> -u <user> -p <password> -o <path> --authenticationDatabase admin
+`$mongodump -h <host> -d <database> -u <user> -p <password> -o <path> --authenticationDatabase admin`
 
 ### How to run mongostat
 * [Create a Role to Run mongostat](https://docs.mongodb.com/manual/tutorial/manage-users-and-roles/#create-a-role-to-run-mongostat) as below
