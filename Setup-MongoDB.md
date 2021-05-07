@@ -1,3 +1,4 @@
+### How to install MongoDB on Windows
 Download Community version
 
 Install MongoDB as service on Windows, refer to [Start MongoDB Community Edition as a Windows Service](https://docs.mongodb.com/v3.6/tutorial/install-mongodb-on-windows/#start-mdb-edition-as-a-windows-service)
@@ -36,3 +37,5 @@ db.grantRolesToUser(
     ]
 )
 ```
+### How to backup MongoDB
+$mongodump -h <host> -d <database> -u <user> -p <password> -o <path> --authenticationDatabase admin
