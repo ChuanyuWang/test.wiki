@@ -1,6 +1,6 @@
 ### MongoDB ChangeLog
 All releases of MongoDB Community, refer to [link](https://www.mongodb.com/download-center/community/releases)   
-E.g. [MongoDB 3.2 ChangeLog](https://www.mongodb.com/download-center/community/releases)
+E.g. [MongoDB 3.2 ChangeLog](https://docs.mongodb.com/manual/release-notes/3.2-changelog/)
 
 ### How to install MongoDB on Windows
 Download Community version
