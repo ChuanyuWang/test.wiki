@@ -38,7 +38,17 @@ db.grantRolesToUser(
 )
 ```
 ### How to backup MongoDB
-`$mongodump -h <host> -d <database> -u <user> -p <password> -o <path> --authenticationDatabase admin`
+There are backup and restore tools from [MongoDB v3.2](https://docs.mongodb.com/v3.2/tutorial/backup-and-restore-tools/). See sample command in below
+```
+$mongodump
+$mongodump --out /data/backup/
+$mongodump --collection myCollection --db test
+$mongodump --host mongodb.example.net --port 27017
+$mongodump -h <host> -d <database> -u <user> -p <password> -o <path> --authenticationDatabase admin
+```
+Be careful before running `mongodump` command.  
+- `mongodump` overwrites output files if they exist in the backup data folder.
+- The default output folder is the `dump/` folder.
 
 ### How to run mongostat
 * [Create a Role to Run mongostat](https://docs.mongodb.com/manual/tutorial/manage-users-and-roles/#create-a-role-to-run-mongostat) as below
