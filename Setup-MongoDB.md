@@ -99,6 +99,7 @@ switched to db admin
 1
 > db.serverStatus().storageEngine
 { "name" : "wiredTiger", "supportsCommittedReads" : true }
+```
 
 ### How to upgrade MongoDB from 3.2 to 3.6 in CentOS
 TBD
