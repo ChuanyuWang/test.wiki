@@ -38,7 +38,13 @@ db.grantRolesToUser(
 )
 ```
 ### How to backup MongoDB
-There are backup and restore tools from [MongoDB v3.2](https://docs.mongodb.com/v3.2/tutorial/backup-and-restore-tools/). See sample command in below
+There are import/export tools from [MongoDB v3.2](https://docs.mongodb.com/v3.2/tutorial/backup-and-restore-tools/). 
+- [`mongoexport`](https://docs.mongodb.com/v3.2/reference/program/mongoexport/#bin.mongoexport)
+- [`mongoimport`](https://docs.mongodb.com/v3.2/reference/program/mongoimport/#bin.mongoimport)
+- [`mongodump`](https://docs.mongodb.com/v3.2/reference/program/mongodump/#bin.mongodump)
+- [`mongorestore`](https://docs.mongodb.com/v3.2/reference/program/mongorestore/#bin.mongorestore)
+
+Sample commands of `mongodump` in below
 ```
 $mongodump
 $mongodump --out /data/backup/
