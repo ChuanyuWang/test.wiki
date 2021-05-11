@@ -123,7 +123,7 @@ gpgkey=https://www.mongodb.org/static/pgp/server-3.4.asc
 Check the available updates with command `yum list mongodb-org`, you will see below results:
 ```
 Installed Packages
-mongodb-org.x86_64                                            3.2.22-1.el7                                            @mongodb-org-3.2
+mongodb-org.x86_64                                            3.2.22-1.el7
 Available Packages
 mongodb-org.x86_64                                            3.4.24-1.el7
 ```
