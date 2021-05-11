@@ -27,11 +27,11 @@ sudo service mongod stop
 sudo service mongod restart
 sudo service mongod status
 ```
-You can verify that the mongod process has started successfully by checking the contents of the log file at /var/log/mongodb/mongod.log for a line reading
+You can verify that the mongod process has started successfully by checking the contents of the log file at `/var/log/mongodb/mongod.log` for a line reading
 ```
 [initandlisten] waiting for connections on port <port>
 ```
-where <port> is the port configured in /etc/mongod.conf, 27017 by default.
+where `<port>` is the port configured in `/etc/mongod.conf`, `27017` by default.
 
 You can optionally ensure that MongoDB will start following a system reboot by issuing the following command:
 ```
