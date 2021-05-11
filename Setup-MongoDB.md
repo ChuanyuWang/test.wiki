@@ -2,6 +2,42 @@
 All releases of MongoDB Community, refer to [link](https://www.mongodb.com/download-center/community/releases)   
 E.g. [MongoDB 3.2 ChangeLog](https://docs.mongodb.com/manual/release-notes/3.2-changelog/)
 
+### How to install MongoDB on CentOS
+By default, MongoDB runs using the mongod user account and uses the following default directories:  
+- `/var/lib/mongo` (the data directory)
+- `/var/log/mongodb` (the log directory)
+
+If you installed via the package manager,
+The default directories are created, and the owner and group for these directories are set to `mongod`.  
+
+To use a data directory and/or log directory other than the default directories:
+1. Create the new directory or directories.
+2. Edit the the configuration file `/etc/mongod.conf` and modify the following fields accordingly:
+    * `storage.dbPath` to specify a new data directory path (e.g. /some/data/directory)
+    * `systemLog.path` to specify a new log file path (e.g. /some/log/directory/mongod.log)
+3. Ensure that the user running MongoDB has access to the directory or directories.
+```
+chown -R mongod:mongod <directory>
+```
+
+### How to start/stop MongoDB service
+```
+sudo service mongod start
+sudo service mongod stop
+sudo service mongod restart
+sudo service mongod status
+```
+You can verify that the mongod process has started successfully by checking the contents of the log file at /var/log/mongodb/mongod.log for a line reading
+```
+[initandlisten] waiting for connections on port <port>
+```
+where <port> is the port configured in /etc/mongod.conf, 27017 by default.
+
+You can optionally ensure that MongoDB will start following a system reboot by issuing the following command:
+```
+sudo chkconfig mongod on
+```
+
 ### How to install MongoDB on Windows
 Download Community version
 
