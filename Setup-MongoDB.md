@@ -102,4 +102,10 @@ switched to db admin
 ```
 
 ### How to upgrade MongoDB from 3.2 to 3.6 in CentOS
-TBD
+Check the official documents before upgrading, and make sure MongoDB 3.2 is the latest patch, in my case, it's 3.2.22
+- https://docs.mongodb.com/manual/release-notes/3.4-compatibility/
+- https://docs.mongodb.com/manual/release-notes/3.6-compatibility/
+
+Then follow the steps described in below:
+- https://docs.mongodb.com/manual/release-notes/3.4-upgrade-standalone/
+- https://docs.mongodb.com/manual/release-notes/3.6-upgrade-standalone//
