@@ -112,7 +112,7 @@ Check the roles are assigned correctly with below commands
 }
 ```
 
-The user been assigned role `root` is super user.
+The user been assigned role `root` is super user, who is able to do anything.
 ```
 db.createUser({user:"root",pwd:"root",roles:["root"]})
 ```
