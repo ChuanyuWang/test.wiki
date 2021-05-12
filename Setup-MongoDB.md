@@ -95,8 +95,8 @@ Check the roles are assigned correctly with below commands
 ```
 > db.getUser("anotherUser")
 {
-        "_id" : "admin.admin",
-        "user" : "admin",
+        "_id" : "admin.anotheruser",
+        "user" : "anotherUser",
         "db" : "admin",
         "roles" : [
                 {
