@@ -77,6 +77,38 @@ db.grantRolesToUser(
     ]
 )
 ```
+Check the roles are assigned correctly with below commands
+```
+> db.getUser("admin")
+{
+        "_id" : "admin.admin",
+        "user" : "admin",
+        "db" : "admin",
+        "roles" : [
+                {
+                        "role" : "readWrite",
+                        "db" : "config"
+                },
+                {
+                        "role" : "userAdminAnyDatabase",
+                        "db" : "admin"
+                },
+                {
+                        "role" : "mongostatRole",
+                        "db" : "admin"
+                },
+                {
+                        "role" : "dbAdminAnyDatabase",
+                        "db" : "admin"
+                },
+                {
+                        "role" : "readWriteAnyDatabase",
+                        "db" : "admin"
+                }
+        ]
+}
+```
+
 #### MongoDB built-in roles
 https://docs.mongodb.com/manual/reference/built-in-roles/
 * readWriteAnyDatabase
