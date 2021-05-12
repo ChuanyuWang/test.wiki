@@ -55,7 +55,7 @@ storage:
 security:
   authorization: "enabled"
 ```
-execute `mongo` to create admin user. It's better to create another user to read and write database
+Create the very first user `admin` which is used to create the other users. Execute `mongo` command:
 ```
 use admin
 db.createUser(
@@ -67,12 +67,24 @@ db.createUser(
 )
 exit
 ```
-**Remember to exit** and re-login with `admin` again before next operations. In order to read/write database `config`, additional role is required to be granted to user `admin`, because database `config` and `local` are built-in database reserved by MongoDB.
+**Remember to exit** and re-login with `admin` again before next operations. It's better to create another user to read and write database. 
+```
+use admin
+db.auth("admin", "pass")
+db.createUser(
+  {
+    user: "anotherUser",
+    pwd: "pass",
+    roles: []
+  }
+)
+```
+In order to read/write database `config`, additional role is required to be granted, because database `config` and `local` are built-in database reserved by MongoDB.
 ```
 use admin
 db.auth("admin", "pass")
 db.grantRolesToUser(
-    "admin",
+    "anotherUser",
     [
       { role: "readWrite", db: "config" },
       { role: "readWriteAnyDatabase", db: "admin" }
@@ -81,7 +93,7 @@ db.grantRolesToUser(
 ```
 Check the roles are assigned correctly with below commands
 ```
-> db.getUser("admin")
+> db.getUser("anotherUser")
 {
         "_id" : "admin.admin",
         "user" : "admin",
