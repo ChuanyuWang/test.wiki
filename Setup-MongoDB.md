@@ -95,31 +95,26 @@ Check the roles are assigned correctly with below commands
 ```
 > db.getUser("anotherUser")
 {
-        "_id" : "admin.anotheruser",
-        "user" : "anotherUser",
-        "db" : "admin",
-        "roles" : [
-                {
-                        "role" : "readWrite",
-                        "db" : "config"
-                },
-                {
-                        "role" : "userAdminAnyDatabase",
-                        "db" : "admin"
-                },
-                {
-                        "role" : "mongostatRole",
-                        "db" : "admin"
-                },
-                {
-                        "role" : "dbAdminAnyDatabase",
-                        "db" : "admin"
-                },
-                {
-                        "role" : "readWriteAnyDatabase",
-                        "db" : "admin"
-                }
-        ]
+    "_id": "admin.anotheruser",
+    "user": "anotherUser",
+    "db": "admin",
+    "roles": [{
+            "role": "readWrite",
+            "db": "config"
+        }, {
+            "role": "userAdminAnyDatabase",
+            "db": "admin"
+        }, {
+            "role": "mongostatRole",
+            "db": "admin"
+        }, {
+            "role": "dbAdminAnyDatabase",
+            "db": "admin"
+        }, {
+            "role": "readWriteAnyDatabase",
+            "db": "admin"
+        }
+    ]
 }
 ```
 
