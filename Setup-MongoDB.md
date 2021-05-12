@@ -211,9 +211,12 @@ mongodb-org.x86_64                                            3.4.24-1.el7
 ```
 
 
-View `FeatureCompatibilityVersion` after upgrading MongoDB 3.4 with below command, and role `clusterAdmin` is required to view or set `FeatureCompatibilityVersion`
+View `FeatureCompatibilityVersion` after upgrading MongoDB 3.4 with below command, and role `clusterAdmin` is required to view or set `FeatureCompatibilityVersion`.
 ```
 > use admin
 > db.grantRolesToUser( "admin", [{ role: "clusterAdmin", db: "admin" }] )
 > db.adminCommand( { getParameter: 1, featureCompatibilityVersion: 1 } )
+{ "featureCompatibilityVersion" : "3.2", "ok" : 1 }
+> db.adminCommand( { setFeatureCompatibilityVersion: "3.4" } )
+{ "ok" : 1 }
 ```
