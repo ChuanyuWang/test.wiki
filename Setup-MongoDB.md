@@ -65,7 +65,7 @@ db.createUser(
 )
 exit
 ```
-**Remember to exit** and re-login with `admin` again before next operations.
+**Remember to exit** and re-login with `admin` again before next operations. In order to read/write database `config`, additional role is required to be granted to user `admin`, because database `config` and `local` are built-in database reserved by MongoDB.
 ```
 use admin
 db.auth("admin", "pass")
@@ -77,6 +77,18 @@ db.grantRolesToUser(
     ]
 )
 ```
+#### Database built-in roles
+* readWriteAnyDatabase
+
+Provides the same privileges as readWrite on all databases except local and config. The role also provides the listDatabases action on the cluster as a whole.
+
+Changed in version 3.4: Prior to 3.4, readWriteAnyDatabase includes local and config databases. To provide readWrite privileges on the local database, create a user in the admin database with readWrite role in the local database.
+
+* dbAdminAnyDatabase
+Provides the same privileges as dbAdmin on all databases except local and config. The role also provides the listDatabases action on the cluster as a whole.
+
+Changed in version 3.4: Prior to 3.4, dbAdminAnyDatabase includes local and config databases. To provide dbAdmin privileges on the local database, create a user in the admin database with dbAdmin role in the local database.
+
 ### How to backup MongoDB
 There are import/export tools from [MongoDB v3.2](https://docs.mongodb.com/v3.2/tutorial/backup-and-restore-tools/). 
 - [`mongoexport`](https://docs.mongodb.com/v3.2/reference/program/mongoexport/#bin.mongoexport)
