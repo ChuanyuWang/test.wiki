@@ -112,6 +112,11 @@ Check the roles are assigned correctly with below commands
 }
 ```
 
+The user been assigned role `root` is super user.
+```
+db.createUser({user:"root",pwd:"root",roles:["root"]})
+```
+
 #### MongoDB built-in roles
 https://docs.mongodb.com/manual/reference/built-in-roles/
 * readWriteAnyDatabase
