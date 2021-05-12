@@ -81,15 +81,15 @@ db.grantRolesToUser(
 https://docs.mongodb.com/manual/reference/built-in-roles/
 * readWriteAnyDatabase
 
-Provides the same privileges as readWrite on all databases except local and config. The role also provides the listDatabases action on the cluster as a whole.
+Provides the same privileges as `readWrite` on all databases except `local` and `config`. The role also provides the `listDatabases` action on the cluster as a whole.
 
-Changed in version 3.4: Prior to 3.4, readWriteAnyDatabase includes local and config databases. To provide readWrite privileges on the local database, create a user in the admin database with readWrite role in the local database.
+Changed in version 3.4: Prior to 3.4, `readWriteAnyDatabase` includes `local` and `config` databases. To provide readWrite privileges on the local database, create a user in the `admin` database with `readWrite` role in the `local` database.
 
 * dbAdminAnyDatabase
 
-Provides the same privileges as dbAdmin on all databases except local and config. The role also provides the listDatabases action on the cluster as a whole.
+Provides the same privileges as `dbAdmin` on all databases except `local` and `config`. The role also provides the `listDatabases` action on the cluster as a whole.
 
-Changed in version 3.4: Prior to 3.4, dbAdminAnyDatabase includes local and config databases. To provide dbAdmin privileges on the local database, create a user in the admin database with dbAdmin role in the local database.
+Changed in version 3.4: Prior to 3.4, dbAdminAnyDatabase includes `local` and `config` databases. To provide `dbAdmin` privileges on the `local` database, create a user in the `admin` database with `dbAdmin` role in the `local` database.
 
 ### How to backup MongoDB
 There are import/export tools from [MongoDB v3.2](https://docs.mongodb.com/v3.2/tutorial/backup-and-restore-tools/). 
