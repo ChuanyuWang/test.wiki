@@ -102,13 +102,7 @@ Check the roles are assigned correctly with below commands
             "role": "readWrite",
             "db": "config"
         }, {
-            "role": "userAdminAnyDatabase",
-            "db": "admin"
-        }, {
             "role": "mongostatRole",
-            "db": "admin"
-        }, {
-            "role": "dbAdminAnyDatabase",
             "db": "admin"
         }, {
             "role": "readWriteAnyDatabase",
