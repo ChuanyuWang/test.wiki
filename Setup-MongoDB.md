@@ -169,8 +169,8 @@ db.grantRolesToUser(
     ]
 )
 ```
-* Run `mongostat` with above user
-`$mongostat -uh<host> -d <database> -u <user> -p <password> --authenticationDatabase admin`
+* Run `mongostat` with above user   
+`$mongostat -h <host> -d <database> -u <user> -p <password> --authenticationDatabase admin`
 
 ### How to check storage engine of MongoDB
 The `serverStatus` command output has a property [`serverStatus.storageEngine`](https://docs.mongodb.com/manual/reference/command/serverStatus/#storageengine). It is a document with data about the current storage engine. The `name` property of this document tells the current storage engine.
