@@ -20,7 +20,7 @@ To use a data directory and/or log directory other than the default directories:
 chown -R mongod:mongod <directory>
 ```
 
-### How to start/stop MongoDB service
+#### How to start/stop MongoDB service
 ```
 sudo service mongod start
 sudo service mongod stop
@@ -42,6 +42,14 @@ sudo chkconfig mongod on
 Download Community version
 
 Install MongoDB as service on Windows, refer to [Start MongoDB Community Edition as a Windows Service](https://docs.mongodb.com/v3.6/tutorial/install-mongodb-on-windows/#start-mdb-edition-as-a-windows-service)
+
+#### Configure a Windows Service for MongoDB Community Edition
+* Open an Administrator command prompt
+* Create directories for your database and log files
+```
+mkdir c:\data\db
+mkdir c:\data\log
+```
 
 Enable authorization in `mongod.cfg` file
 ```
