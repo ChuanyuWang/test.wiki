@@ -218,7 +218,7 @@ Check the official documents before upgrading, and make sure MongoDB 3.2 is the 
 
 Then follow the steps described in below:
 - https://docs.mongodb.com/manual/release-notes/3.4-upgrade-standalone/
-- https://docs.mongodb.com/manual/release-notes/3.6-upgrade-standalone//
+- https://docs.mongodb.com/manual/release-notes/3.6-upgrade-standalone/
 
 Create `/etc/yum.repos.d/mongodb-org-3.4.repo` file with below content:
 ```
