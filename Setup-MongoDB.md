@@ -42,6 +42,23 @@ sudo chkconfig mongod on
 Download MongoDB Community version, https://www.mongodb.com/try/download/community
 
 Install MongoDB as service on Windows, refer to [Start MongoDB Community Edition as a Windows Service](https://docs.mongodb.com/v3.6/tutorial/install-mongodb-on-windows/#start-mdb-edition-as-a-windows-service)
+- Create directories
+```
+mkdir c:\data\db
+mkdir c:\data\log
+```
+- Create a configuration file
+For example, create a file at `C:\Program Files\MongoDB\Server\3.4\mongod.cfg` that specifies both `systemLog.path` and `storage.dbPath`:
+```
+systemLog:
+    destination: file
+    path: c:\data\log\mongod.log
+storage:
+    dbPath: c:\data\db
+```
+- Install the MongoDB service
+Run all of the following commands in Command Prompt with “Administrative Privileges”.   
+`"C:\Program Files\MongoDB\Server\3.4\bin\mongod.exe" --config "C:\Program Files\MongoDB\Server\3.4\mongod.cfg" --install`
 
 ### Create MongoDB users
 
