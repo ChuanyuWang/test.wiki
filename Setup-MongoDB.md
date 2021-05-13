@@ -48,7 +48,7 @@ mkdir c:\data\db
 mkdir c:\data\log
 ```
 - Create a configuration file
-For example, create a file at `C:\Program Files\MongoDB\Server\3.4\mongod.cfg` that specifies both `systemLog.path` and `storage.dbPath`:
+For example, create a file at `C:\mongodb\mongod.cfg` that specifies both `systemLog.path` and `storage.dbPath`:
 ```
 systemLog:
     destination: file
@@ -58,7 +58,7 @@ storage:
 ```
 - Install the MongoDB service
 Run all of the following commands in Command Prompt with “Administrative Privileges”.   
-`"C:\Program Files\MongoDB\Server\3.4\bin\mongod.exe" --config "C:\Program Files\MongoDB\Server\3.4\mongod.cfg" --install`
+`"C:\Program Files\MongoDB\Server\3.4\bin\mongod.exe" --config "C:\mongodb\mongod.cfg" --install`
 
 ### Create MongoDB users
 
