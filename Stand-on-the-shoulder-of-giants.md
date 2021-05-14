@@ -55,5 +55,8 @@ This project is initialized from [express generator](https://github.com/petecoop
 npm install --registry=https://registry.npm.taobao.org
 ```
 
+### Mongo Playground
+- https://mongoplayground.net/p/TJQydeicsPd
+
 ## Github
 How to accelerate accessing Github within China? Use https://github.zhlh6.cn/ to generate your own git ssh link.
