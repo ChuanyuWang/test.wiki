@@ -2,6 +2,9 @@
 All releases of MongoDB Community, refer to [link](https://www.mongodb.com/download-center/community/releases)   
 E.g. [MongoDB 3.2 ChangeLog](https://docs.mongodb.com/manual/release-notes/3.2-changelog/)
 
+### Check compatibility of MongoDB Node.js drvier
+https://docs.mongodb.com/drivers/node/current/compatibility/
+
 ### How to install MongoDB on CentOS
 By default, MongoDB runs using the mongod user account and uses the following default directories:  
 - `/var/lib/mongo` (the data directory)
