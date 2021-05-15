@@ -267,6 +267,14 @@ enabled=1
 gpgkey=https://www.mongodb.org/static/pgp/server-3.6.asc
 ```
 
+Check the available updates with command yum list mongodb-org, you will see below results:
+```
+Installed Packages
+mongodb-org.x86_64                                            3.4.24-1.el7
+Available Packages
+mongodb-org.x86_64                                            3.6.23-1.el7
+```
+
 Stop running MongoDB service and update binary
 ```
 service mongod stop
