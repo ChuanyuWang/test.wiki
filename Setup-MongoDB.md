@@ -266,3 +266,20 @@ gpgcheck=1
 enabled=1
 gpgkey=https://www.mongodb.org/static/pgp/server-3.6.asc
 ```
+
+Stop running MongoDB service and update binary
+```
+service mongod stop
+yum update mongodb-org
+```
+
+View `FeatureCompatibilityVersion` after upgrading MongoDB 3.6 with below command, and role `clusterAdmin` is required to view or set `FeatureCompatibilityVersion`.
+```
+> use admin
+> db.grantRolesToUser( "admin", [{ role: "clusterAdmin", db: "admin" }] )
+> db.adminCommand( { getParameter: 1, featureCompatibilityVersion: 1 } )
+{ "featureCompatibilityVersion" : "3.4", "ok" : 1 }
+> db.adminCommand( { setFeatureCompatibilityVersion: "3.6" } )
+{ "ok" : 1 }
+```
+Start MongoDB with `service mongod start`.
