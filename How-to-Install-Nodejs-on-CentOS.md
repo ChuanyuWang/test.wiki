@@ -14,6 +14,11 @@ Above two commands help a lot.
 
 `yum list nodejs --showduplicates`
 
+Clean cache of metadata if new version can't be listed by yum
+```
+# yum clean metadata
+```
+
 E.g.
 ```
 $yum list nodejs --showduplicates
