@@ -40,4 +40,5 @@ Updated:
 
 Complete!
 ```
-**Remember to enable `node` to listen port under 1024**
+**Remember to enable `node` to listen port under 1024**   
+`setcap CAP_NET_BIND_SERVICE+eip /usr/bin/node`
