@@ -241,6 +241,11 @@ Available Packages
 mongodb-org.x86_64                                            3.4.24-1.el7
 ```
 
+Stop running MongoDB service and update binary
+```
+service mongod stop
+yum update mongodb-org
+```
 
 View `FeatureCompatibilityVersion` after upgrading MongoDB 3.4 with below command, and role `clusterAdmin` is required to view or set `FeatureCompatibilityVersion`.
 ```
@@ -250,4 +255,14 @@ View `FeatureCompatibilityVersion` after upgrading MongoDB 3.4 with below comman
 { "featureCompatibilityVersion" : "3.2", "ok" : 1 }
 > db.adminCommand( { setFeatureCompatibilityVersion: "3.4" } )
 { "ok" : 1 }
+```
+
+Create a /etc/yum.repos.d/mongodb-org-3.6.repo file so that you can install MongoDB directly using yum:
+```
+[mongodb-org-3.6]
+name=MongoDB Repository
+baseurl=https://repo.mongodb.org/yum/redhat/$releasever/mongodb-org/3.6/x86_64/
+gpgcheck=1
+enabled=1
+gpgkey=https://www.mongodb.org/static/pgp/server-3.6.asc
 ```
