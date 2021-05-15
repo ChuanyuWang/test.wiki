@@ -257,7 +257,7 @@ View `FeatureCompatibilityVersion` after upgrading MongoDB 3.4 with below comman
 { "ok" : 1 }
 ```
 
-Create a /etc/yum.repos.d/mongodb-org-3.6.repo file so that you can install MongoDB directly using yum:
+Create a `/etc/yum.repos.d/mongodb-org-3.6.repo` file so that you can install MongoDB directly using yum:
 ```
 [mongodb-org-3.6]
 name=MongoDB Repository
