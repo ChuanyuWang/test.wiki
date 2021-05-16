@@ -7,6 +7,7 @@ to
 ```
 collection.explain().aggregate(...)
 ```
+will give you the desired results (documentation [here](https://docs.mongodb.com/manual/reference/method/db.collection.explain/)).
 
 For older versions <= 2.6, you will need to use the [`explain`](https://docs.mongodb.com/manual/reference/method/db.collection.aggregate/#example-aggregate-method-explain-option) option for aggregation pipeline operations.   
 `explain:true`
