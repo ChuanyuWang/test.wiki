@@ -2,7 +2,6 @@ Starting with MongoDB version 3.0, simply changing the order from
 
 ```
 collection.aggregate(...).explain()
-
 ```
 to
 ```
