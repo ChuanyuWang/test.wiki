@@ -173,6 +173,13 @@ Be careful before running `mongodump` command.
 - `mongodump` overwrites output files if they exist in the backup data folder.
 - The default output folder is the `dump/` folder.
 
+### How to restore MongoDB
+Refer to https://docs.mongodb.com/v3.6/reference/program/mongorestore/#bin.mongorestore   
+The `path-to-folder` specifies the dump directory which contains `*.bson` and `*.json` files.   
+```
+mongorestore --username user --password pass --db database --dir <path-to-folder> --authenticationDatabase admin
+```
+
 ### How to run mongostat
 * [Create a Role to Run mongostat](https://docs.mongodb.com/manual/tutorial/manage-users-and-roles/#create-a-role-to-run-mongostat) as below
 ```
