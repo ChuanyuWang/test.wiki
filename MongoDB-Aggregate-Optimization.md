@@ -32,20 +32,20 @@ An important consideration with the Aggregation Framework is that an index can o
 
 ### Optimizing pipelines
 In general, you can optimize aggregation pipelines by:
-- Starting a pipeline with a $match stage to restrict processing to relevant documents.
-- Ensuring the initial $match / $sort stages are supported by an efficient index.
-- Filtering data early using $match, $limit , and $skip .
+- Starting a pipeline with a `$match` stage to restrict processing to relevant documents.
+- Ensuring the initial `$match` / `$sort` stages are supported by an efficient index.
+- Filtering data early using `$match`, `$limit`, and `$skip`.
 - Minimizing unnecessary stages and document manipulation (perhaps reconsidering your schema if complicated aggregation gymnastics are required).
-- Taking advantage of newer aggregation operators if you have upgraded your MongoDB server. For example, MongoDB 3.4 added many new aggregation stages and expressions including support for working with arrays, strings, and facets.
+- Taking advantage of newer aggregation operators if you have upgraded your MongoDB server. For example, MongoDB 3.4 added many [new aggregation stages and expressions](https://docs.mongodb.com/manual/release-notes/3.4/#aggregation) including support for working with arrays, strings, and facets.
 
 There are also a number of [Aggregation Pipeline Optimizations](https://docs.mongodb.com/manual/core/aggregation-pipeline-optimization/) that automatically happen depending on your MongoDB server version. For example, adjacent stages may be coalesced and/or reordered to improve execution without affecting the output results.
 
 ### Limitations
 
-As at MongoDB 3.4, the Aggregation Framework explain option provides information on how a pipeline is processed but does not support the same level of detail as the executionStats mode for a find() query. If you are focused on optimizing initial query execution you will likely find it beneficial to review the equivalent find().explain() query with [executionStats or allPlansExecution verbosity](https://docs.mongodb.com/manual/reference/method/cursor.explain/#verbosity-modes).
+As at MongoDB 3.4, the Aggregation Framework `explain` option provides information on how a pipeline is processed but does not support the same level of detail as the `executionStats` mode for a `find()` query. If you are focused on optimizing initial query execution you will likely find it beneficial to review the equivalent `find().explain()` query with [executionStats or allPlansExecution verbosity](https://docs.mongodb.com/manual/reference/method/cursor.explain/#verbosity-modes).
 
 There are a few relevant feature requests to watch/upvote in the MongoDB issue tracker regarding more detailed execution stats to help optimize/profile aggregation pipelines:
 
-- SERVER-19758: Add "executionStats" and "allPlansExecution" explain modes to aggregation explain
-- SERVER-21784: Track execution stats for each aggregation pipeline stage and expose via explain
-- SERVER-22622: Improve $lookup explain to indicate query plan on the "from" collection
+- [SERVER-19758: Add "executionStats" and "allPlansExecution" explain modes to aggregation explain](https://jira.mongodb.org/browse/SERVER-19758)
+- [SERVER-21784: Track execution stats for each aggregation pipeline stage and expose via explain](https://jira.mongodb.org/browse/SERVER-21784)
+- [SERVER-22622: Improve $lookup explain to indicate query plan on the "from" collection](https://jira.mongodb.org/browse/SERVER-22622)
