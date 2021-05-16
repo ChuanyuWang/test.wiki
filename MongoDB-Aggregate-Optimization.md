@@ -27,7 +27,7 @@ db.collection.aggregate([
 )
 ```
 
-An important consideration with the Aggregation Framework is that an index can only be used to fetch the initial data for a pipeline (e.g. usage of $match, $sort, $geonear at the beginning of a pipeline) as well as subsequent $lookup and $graphLookup stages. Once data has been fetched into the aggregation pipeline for processing (e.g. passing through stages like $project, $unwind, and $group) further manipulation will be in-memory (possibly using temporary files if the allowDiskUse option is set).
+An important consideration with the Aggregation Framework is that an index can only be used to fetch the initial data for a pipeline (e.g. usage of `$match`, `$sort`, `$geonear` at the beginning of a pipeline) as well as subsequent `$lookup` and `$graphLookup` stages. Once data has been fetched into the aggregation pipeline for processing (e.g. passing through stages like `$project`, `$unwind`, and `$group`) further manipulation will be in-memory (possibly using temporary files if the `allowDiskUse` option is set).
 
 ### Optimizing pipelines
 In general, you can optimize aggregation pipelines by:
