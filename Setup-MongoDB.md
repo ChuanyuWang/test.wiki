@@ -175,7 +175,8 @@ Be careful before running `mongodump` command.
 
 ### How to restore MongoDB
 Refer to https://docs.mongodb.com/v3.6/reference/program/mongorestore/#bin.mongorestore   
-The `path-to-folder` specifies the dump directory which contains `*.bson` and `*.json` files.   
+E.g. Restore one database from a dump folder
+The `path-to-folder` specifies the dump directory which contains `*.bson` and `*.json` files belongs to one database.   
 ```
 mongorestore --username user --password pass --db database --dir <path-to-folder> --authenticationDatabase admin
 ```
