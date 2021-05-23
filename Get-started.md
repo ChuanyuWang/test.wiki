@@ -51,3 +51,14 @@ index
         |-- /myreadbooks
         |-- /trial
 ```
+
+### Logging
+Find log which contains `[ERROR]` string from `out.log` file
+```
+grep "\[ERROR\]" out.log
+```
+
+Find log which contains `[ERROR]` string from `out.log` file, and display 3 lines before context, and 5 lines after context
+```
+grep "\[ERROR\]" -B 3 -C 5 out.log
+```
