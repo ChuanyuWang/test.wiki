@@ -1,7 +1,7 @@
 Follow the below steps to start development on this project
 
 ## Prerequisite
-* [Nodejs](https://nodejs.org/) 10.x with npm - latest
+* [Nodejs](https://nodejs.org/) 12.x with npm - latest
 * [MongoDB](https://www.mongodb.com/) Community Server version - 3.6.x - latest
 
 ## Clone the code
@@ -20,6 +20,9 @@ npm install --registry=https://registry.npm.taobao.org
 bower install
 npm run dev
 ```
+
+Create super admin user, TBD   
+Create 1st `test` tenant
 
 ## Production model
 npm run build
