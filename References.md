@@ -1,20 +1,18 @@
-### Bootstrap
+### UI Components
+#### Bootstrap
 * [Bootstrap v3 documents](https://v3.bootcss.com/)
 
-### Bootstrap Table
+#### Bootstrap Table
 * [Bootstrap Table v1.15.5 documents](https://bootstrap-table.com/versions/1.15.5/)
 * [GitHub](https://github.com/wenzhixin/bootstrap-table)
 * [CHANGELOG](https://github.com/wenzhixin/bootstrap-table/blob/develop/CHANGELOG.md)
 
-### Bootbox.js
+#### Bootbox.js
 * [BootboxJS documents](http://bootboxjs.com/)
 * [GitHub](https://github.com/makeusabrew/bootbox)
 * [npm](https://www.npmjs.com/package/bootbox)
 
-### Webpack
-* [Webpack v4 documents](https://v4.webpack.js.org/)
-
-### Vue.js
+#### Vue.js
 * [Vue.js v2 Chinese documents](https://cn.vuejs.org/v2/guide/)
 * [Vue.js v2 English documents](https://vuejs.org/v2/guide/)
 * [Vue.js v3 Chinese documents](https://v3.cn.vuejs.org/guide/)
@@ -23,11 +21,15 @@
 * [npm](https://www.npmjs.com/package/vue)
 * [Release notes](https://github.com/vuejs/vue/releases)
 
-### Vuetify
+#### Vuetify
 * [Chinese documents](https://vuetifyjs.com/zh-Hans/)
 * [English documents](https://vuetifyjs.com/en/)
 * [GitHub](https://github.com/vuetifyjs/vuetify)
 * [npm](https://www.npmjs.com/package/vuetify)
+
+### Dependencies
+#### Webpack
+* [Webpack v4 documents](https://v4.webpack.js.org/)
 
 ### PM2
 * [PM2 documents](https://pm2.keymetrics.io/)
@@ -46,7 +48,7 @@
 * [Material Design](https://material.io/)
 * [Material Design Color Tool](https://material.io/resources/color/#!/?view.left=0&view.right=0&primary.color=43a047&secondary.color=43A047)
 
-## CDN
+### CDN
 [Popular Free CDN in China](https://blog.skk.moe/post/public-cdn-in-diffrent-views/)
 * https://cdnjs.com/
 * https://css.loli.net/
@@ -58,5 +60,5 @@
 * https://www.bootcdn.cn/ (reject .cc .top)
 * http://lib.sinaapp.com/
 
-# Map Card
+### Map Card
 * [Baidu map name card](http://api.map.baidu.com/mapCard/)
