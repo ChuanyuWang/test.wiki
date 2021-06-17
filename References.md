@@ -6,6 +6,11 @@
 * [GitHub](https://github.com/wenzhixin/bootstrap-table)
 * [CHANGELOG](https://github.com/wenzhixin/bootstrap-table/blob/develop/CHANGELOG.md)
 
+### Bootbox.js
+* [BootboxJS documents](http://bootboxjs.com/)
+* [GitHub](https://github.com/makeusabrew/bootbox)
+* [npm](https://www.npmjs.com/package/bootbox)
+
 ### Webpack
 * [Webpack v4 documents](https://v4.webpack.js.org/)
 
