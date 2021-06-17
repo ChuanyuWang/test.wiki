@@ -9,6 +9,15 @@
 ### Webpack
 * [Webpack v4 documents](https://v4.webpack.js.org/)
 
+### Vue.js
+* [Vue.js v2 Chinese documents](https://cn.vuejs.org/v2/guide/)
+* [Vue.js v2 English documents](https://vuejs.org/v2/guide/)
+* [Vue.js v3 Chinese documents](https://v3.cn.vuejs.org/guide/)
+* [Vue.js v3 English documents](https://v3.vuejs.org/)
+* [GitHub](https://github.com/vuejs/vue)
+* [npm](https://www.npmjs.com/package/vue)
+* [Release notes](https://github.com/vuejs/vue/releases)
+
 ### Vuetify
 * [Chinese documents](https://vuetifyjs.com/zh-Hans/)
 * [English documents](https://vuetifyjs.com/en/)
