@@ -32,31 +32,10 @@ This project is initialized from [express generator](https://github.com/petecoop
   * [vue-easytable](https://www.npmjs.com/package/vue-easytable)
   * [vuetable-2](https://www.npmjs.com/package/vuetable-2)
 
-## Database
-* [MongoDB](https://www.mongodb.com/)
-
-## Map
-* [Baidu map name card](http://api.map.baidu.com/mapCard/)
-
-## CDN
-[Popular Free CDN in China](https://blog.skk.moe/post/public-cdn-in-diffrent-views/)
-* https://cdnjs.com/
-* https://css.loli.net/
-* https://www.staticfile.org/
-* https://cdn.baomitu.com/ (75cdn)
-* https://www.jsdelivr.com/
-* https://unpkg.com/
-* https://docs.microsoft.com/en-us/aspnet/ajax/cdn/overview
-* http://www.bootcdn.cn/ (reject .cc .top)
-* http://lib.sinaapp.com/
-
 ### Leverage Taobao registryto speed up download
 ```
 npm install --registry=https://registry.npm.taobao.org
 ```
-
-### Mongo Playground
-- https://mongoplayground.net/p/TJQydeicsPd
 
 ## Github
 How to accelerate accessing Github within China? Use https://github.zhlh6.cn/ to generate your own git ssh link.
