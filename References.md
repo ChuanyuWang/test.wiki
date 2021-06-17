@@ -38,7 +38,7 @@
 * [The MongoDB 3.6 Manual](https://docs.mongodb.com/v3.6/)
 * [MongoDB Node.JS Driver v3.6](https://mongodb.github.io/node-mongodb-native/3.6/)
 
-### On-line Editor
+### Online Editor
 * [Codepen.io](https://codepen.io/pen?template=OJJeVge)
 * [Mongo Playground](https://mongoplayground.net/p/TJQydeicsPd)
 
