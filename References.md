@@ -14,3 +14,7 @@
 * [English documents](https://vuetifyjs.com/en/)
 * [GitHub](https://github.com/vuetifyjs/vuetify)
 * [npm](https://www.npmjs.com/package/vuetify)
+
+### PM2
+* [PM2 documents](https://pm2.keymetrics.io/)
+* [npm](https://www.npmjs.com/package/pm2)
