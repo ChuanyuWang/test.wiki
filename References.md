@@ -63,3 +63,8 @@
 
 ### Map Card
 * [Baidu map name card](http://api.map.baidu.com/mapCard/)
+
+### Testing
+* [Mocha](https://mochajs.org/)
+* [Chai](https://www.chaijs.com/)
+* [supertest](https://www.npmjs.com/package/supertest)
