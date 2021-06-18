@@ -1,4 +1,7 @@
 ### UI Components
+#### jQuery
+* [jQuery API documents](https://api.jquery.com/)
+
 #### Bootstrap
 * [Bootstrap v3 documents](https://v3.bootcss.com/)
 
