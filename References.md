@@ -1,34 +1,29 @@
 ### UI Components
-#### jQuery
-* [jQuery API documents](https://api.jquery.com/)
-
-#### Bootstrap
-* [Bootstrap v3 documents](https://v3.bootcss.com/)
-
-#### Bootstrap Table
-* [Bootstrap Table v1.15.5 documents](https://bootstrap-table.com/versions/1.15.5/)
-* [GitHub](https://github.com/wenzhixin/bootstrap-table)
-* [CHANGELOG](https://github.com/wenzhixin/bootstrap-table/blob/develop/CHANGELOG.md)
-
-#### Bootbox.js
-* [BootboxJS documents](http://bootboxjs.com/)
-* [GitHub](https://github.com/makeusabrew/bootbox)
-* [npm](https://www.npmjs.com/package/bootbox)
-
-#### Vue.js
-* [Vue.js v2 Chinese documents](https://cn.vuejs.org/v2/guide/)
-* [Vue.js v2 English documents](https://vuejs.org/v2/guide/)
-* [Vue.js v3 Chinese documents](https://v3.cn.vuejs.org/guide/)
-* [Vue.js v3 English documents](https://v3.vuejs.org/)
-* [GitHub](https://github.com/vuejs/vue)
-* [npm](https://www.npmjs.com/package/vue)
-* [Release notes](https://github.com/vuejs/vue/releases)
-
-#### Vuetify
-* [Chinese documents](https://vuetifyjs.com/zh-Hans/)
-* [English documents](https://vuetifyjs.com/en/)
-* [GitHub](https://github.com/vuetifyjs/vuetify)
-* [npm](https://www.npmjs.com/package/vuetify)
+* jQuery
+  - [jQuery API documents](https://api.jquery.com/)
+* Bootstrap
+  - [Bootstrap v3 documents](https://v3.bootcss.com/)
+* Bootstrap Table
+  - [Bootstrap Table v1.15.5 documents](https://bootstrap-table.com/versions/1.15.5/)
+  - [GitHub](https://github.com/wenzhixin/bootstrap-table)
+  - [CHANGELOG](https://github.com/wenzhixin/bootstrap-table/blob/develop/CHANGELOG.md)
+* Bootbox.js
+  - [BootboxJS documents](http://bootboxjs.com/)
+  - [GitHub](https://github.com/makeusabrew/bootbox)
+  - [npm](https://www.npmjs.com/package/bootbox)
+* Vue.js
+  - [Vue.js v2 Chinese documents](https://cn.vuejs.org/v2/guide/)
+  - [Vue.js v2 English documents](https://vuejs.org/v2/guide/)
+  - [Vue.js v3 Chinese documents](https://v3.cn.vuejs.org/guide/)
+  - [Vue.js v3 English documents](https://v3.vuejs.org/)
+  - [GitHub](https://github.com/vuejs/vue)
+  - [npm](https://www.npmjs.com/package/vue)
+  - [Release notes](https://github.com/vuejs/vue/releases)
+* Vuetify
+  - [Chinese documents](https://vuetifyjs.com/zh-Hans/)
+  - [English documents](https://vuetifyjs.com/en/)
+  - [GitHub](https://github.com/vuetifyjs/vuetify)
+  - [npm](https://www.npmjs.com/package/vuetify)
 
 ### Dependencies
 #### Webpack
