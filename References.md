@@ -7,6 +7,9 @@
   - [Bootstrap Table v1.15.5 documents](https://bootstrap-table.com/versions/1.15.5/)
   - [GitHub](https://github.com/wenzhixin/bootstrap-table)
   - [CHANGELOG](https://github.com/wenzhixin/bootstrap-table/blob/develop/CHANGELOG.md)
+* Bootstrap Datetime Picker
+  - [Bootstrap 3 Datepicker v4 Docs](https://getdatepicker.com/4/)
+  - [GitHub](https://github.com/Eonasdan/tempus-dominus)
 * Bootbox.js
   - [BootboxJS documents](http://bootboxjs.com/)
   - [GitHub](https://github.com/makeusabrew/bootbox)
