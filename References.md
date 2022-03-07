@@ -72,3 +72,8 @@
 * [Mocha](https://mochajs.org/)
 * [Chai](https://www.chaijs.com/)
 * [supertest](https://www.npmjs.com/package/supertest)
+
+### Tools
+* [CDN云观测](https://cdn.chinaz.com/)
+* [CDN Trace](https://www.17ce.com/cdn)
+* [Site Ping](https://www.17ce.com/site)
