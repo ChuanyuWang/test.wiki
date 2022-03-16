@@ -26,6 +26,7 @@
   - [npm](https://www.npmjs.com/package/vue)
   - [Release notes](https://github.com/vuejs/vue/releases)
   - [vue-template-compiler](https://www.npmjs.com/package/vue-template-compiler)
+  - [Vue Devtools](https://devtools.vuejs.org/)
 * Vuetify
   - [Chinese documents](https://vuetifyjs.com/zh-Hans/)
   - [English documents](https://vuetifyjs.com/en/)
