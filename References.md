@@ -32,6 +32,9 @@
   - [English documents](https://vuetifyjs.com/en/)
   - [GitHub](https://github.com/vuetifyjs/vuetify)
   - [npm](https://www.npmjs.com/package/vuetify)
+* echarts
+  - [echarts](https://echarts.apache.org/zh/index.html)
+  - [vue-echarts](https://github.com/ecomfe/vue-echarts/)
 
 ### Dependencies
 #### Webpack
