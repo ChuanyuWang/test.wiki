@@ -32,6 +32,9 @@
   - [English documents](https://vuetifyjs.com/en/)
   - [GitHub](https://github.com/vuetifyjs/vuetify)
   - [npm](https://www.npmjs.com/package/vuetify)
+* Vue Router
+  - [Vue Router](https://router.vuejs.org/)
+  - [Vue Router v2 only for Vue 2.x](https://v3.router.vuejs.org/)
 * echarts
   - [echarts](https://echarts.apache.org/zh/index.html)
   - [vue-echarts](https://github.com/ecomfe/vue-echarts/)
