@@ -34,7 +34,9 @@
   - [npm](https://www.npmjs.com/package/vuetify)
 * Vue Router
   - [Vue Router](https://router.vuejs.org/)
-  - [Vue Router v2 only for Vue 2.x](https://v3.router.vuejs.org/)
+  - [Vue Router v3 only for Vue 2.x](https://v3.router.vuejs.org/)
+* Vue Loader
+  - [GitHub](https://github.com/vuejs/vue-loader)
 * echarts
   - [echarts](https://echarts.apache.org/zh/index.html)
   - [vue-echarts](https://github.com/ecomfe/vue-echarts/)
