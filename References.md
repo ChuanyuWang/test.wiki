@@ -61,6 +61,7 @@
 
 ### Google Material Design
 * [Material Design](https://material.io/)
+* [Material Design 3](https://m3.material.io/)
 * [Material Design Color Tool](https://material.io/resources/color/#!/?view.left=0&view.right=0&primary.color=43a047&secondary.color=43A047)
 * [Material Design Icons v6.5.95](https://pictogrammers.github.io/@mdi/font/6.5.95/)
 * [Material Design Icons v4.9.95](https://pictogrammers.github.io/@mdi/font/4.9.95/)
