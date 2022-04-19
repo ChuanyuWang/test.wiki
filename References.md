@@ -93,3 +93,4 @@
 * [Regular Express Tester](https://regexr.com/)
 * [Free Icon](https://www.iconfinder.com/search?q=FREE)
 * [Favicon generator](https://favicon.io/favicon-converter/)
+* [Free Clip Image](https://www.pinclipart.com/)
