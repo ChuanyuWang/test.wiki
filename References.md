@@ -98,3 +98,10 @@
 * [Free Icon](https://www.iconfinder.com/search?q=FREE)
 * [Favicon generator](https://favicon.io/favicon-converter/)
 * [Free Clip Image](https://www.pinclipart.com/)
+* [Image Test URL](https://picsum.photos)
+  * Random image with desired size, e.g. https://picsum.photos/200/300 (width 200 & height 300)
+  * Specific Image, e.g. https://picsum.photos/id/237/200/300
+  * Static Random Image, e.g. https://picsum.photos/seed/picsum/200/300
+  * Grayscale Image, e.g. https://picsum.photos/200/300?grayscale
+  * Blur Image, e.g. https://picsum.photos/200/300/?blur=2 (`blur` between `1` and `10`)
+  * webp Image, e.g. https://picsum.photos/200/300.webp
