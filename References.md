@@ -45,6 +45,10 @@
 #### Webpack
 * [Webpack v4 documents](https://v4.webpack.js.org/)
 
+#### log4js
+* [log4js-node](https://log4js-node.github.io/log4js-node/layouts.html)
+* [log4js npm](https://www.npmjs.com/package/log4js)
+
 ### PM2
 * [PM2 documents](https://pm2.keymetrics.io/)
 * [npm](https://www.npmjs.com/package/pm2)
