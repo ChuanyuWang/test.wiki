@@ -104,7 +104,7 @@ db.createUser(
   }
 )
 ```
-In order to read/write database `config`, additional role is required to be granted, because database `config` and `local` are built-in database reserved by MongoDB.
+Role `readWriteAnyDatabase` provides the same read and write permissions as `readWrite` role, except it applies to all but the `local` and `config` databases in the cluster. To provide read and write privileges on `local` and `config` databases, additional role is required to be granted, see below.
 ```
 use admin
 db.auth("admin", "pass")
