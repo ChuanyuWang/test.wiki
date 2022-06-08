@@ -61,7 +61,9 @@ storage:
 ```
 - Install the MongoDB service
 Run all of the following commands in Command Prompt with “Administrative Privileges”.   
-`"C:\Program Files\MongoDB\Server\3.4\bin\mongod.exe" --config "C:\mongodb\mongod.cfg" --install`
+```
+"C:\Program Files\MongoDB\Server\3.4\bin\mongod.exe" --config "C:\mongodb\mongod.cfg" --install
+```
 - Remove the MongoDB service as needed   
 To remove the MongoDB service use the following command:   
 `"C:\Program Files\MongoDB\Server\3.4\bin\mongod.exe" --remove`
