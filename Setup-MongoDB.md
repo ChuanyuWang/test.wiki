@@ -169,11 +169,12 @@ $mongodump
 $mongodump --out /data/backup/
 $mongodump --collection myCollection --db test
 $mongodump --host mongodb.example.net --port 27017
-$mongodump -h <host> -d <database> -u <user> -p <password> -o <path> --authenticationDatabase admin
+$mongodump --host <host> --db <database> --username <user> --password <password> --out <path> --authenticationDatabase admin
 ```
 Be careful before running `mongodump` command.  
 - `mongodump` overwrites output files if they exist in the backup data folder.
 - The default output folder is the `dump/` folder.
+- If you do not specify a database, [mongodump](https://www.mongodb.com/docs/v3.6/reference/program/mongodump/#bin.mongodump) copies all databases in this instance into the dump files.
 
 ### How to restore MongoDB
 Refer to https://docs.mongodb.com/v3.6/reference/program/mongorestore/#bin.mongorestore   
