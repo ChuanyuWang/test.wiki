@@ -157,11 +157,11 @@ Provides the same privileges as `dbAdmin` on all databases except `local` and `c
 Changed in version 3.4: Prior to 3.4, dbAdminAnyDatabase includes `local` and `config` databases. To provide `dbAdmin` privileges on the `local` database, create a user in the `admin` database with `dbAdmin` role in the `local` database.
 
 ### How to backup MongoDB
-There are import/export tools from [MongoDB v3.2](https://docs.mongodb.com/v3.2/tutorial/backup-and-restore-tools/). 
-- [`mongoexport`](https://docs.mongodb.com/v3.2/reference/program/mongoexport/#bin.mongoexport)
-- [`mongoimport`](https://docs.mongodb.com/v3.2/reference/program/mongoimport/#bin.mongoimport)
-- [`mongodump`](https://docs.mongodb.com/v3.2/reference/program/mongodump/#bin.mongodump)
-- [`mongorestore`](https://docs.mongodb.com/v3.2/reference/program/mongorestore/#bin.mongorestore)
+There are import/export tools from [MongoDB v3.6](https://docs.mongodb.com/v3.6/tutorial/backup-and-restore-tools/). 
+- [`mongoexport`](https://docs.mongodb.com/v3.6/reference/program/mongoexport/#bin.mongoexport)
+- [`mongoimport`](https://docs.mongodb.com/v3.6/reference/program/mongoimport/#bin.mongoimport)
+- [`mongodump`](https://docs.mongodb.com/v3.6/reference/program/mongodump/#bin.mongodump)
+- [`mongorestore`](https://docs.mongodb.com/v3.6/reference/program/mongorestore/#bin.mongorestore)
 
 Sample commands of `mongodump` in below
 ```
