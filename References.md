@@ -99,6 +99,7 @@
 * [Favicon generator](https://favicon.io/favicon-converter/)
 * [Free Clip Image](https://www.pinclipart.com/)
 * [ilovepdf](https://www.ilovepdf.com/)
+* [Emojis](https://emojis.github.io/)
 * [Image Test URL](https://picsum.photos)
   * Random image with desired size, e.g. https://picsum.photos/200/300 (width 200 & height 300)
   * Specific Image, e.g. https://picsum.photos/id/237/200/300
