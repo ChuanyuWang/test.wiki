@@ -14,3 +14,21 @@ The most popular process managers for Express and other Node applications are:
 * [Forever](https://github.com/foreverjs/forever)
 
 Using any of these three tools can be very helpful. Here’s a brief look at each of these tools. For a detailed comparison, see http://strong-pm.io/compare/.
+
+### Useful command of PM2
+```
+pm2 logs
+pm2 list|status|ls
+pm2 show id|pid|name
+pm2 -v
+```
+
+### How to Update PM2
+Install the latest PM2 version or specific version by `root` user:
+```
+npm install pm2 -g
+```
+update the in-memory PM2 daemon via command:
+```
+pm2 update
+```
