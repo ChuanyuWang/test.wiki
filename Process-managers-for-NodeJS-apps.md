@@ -18,8 +18,8 @@ Using any of these three tools can be very helpful. Here’s a brief look at eac
 ### Useful command of PM2
 ```
 pm2 logs
-pm2 list|status|ls
-pm2 show id|pid|name
+pm2 <list|status|ls>
+pm2 show <id|name>
 pm2 -v
 ```
 
