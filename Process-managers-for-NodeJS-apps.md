@@ -32,3 +32,10 @@ update the in-memory PM2 daemon via command:
 ```
 pm2 update
 ```
+
+### How to Start app
+```
+#pm2 hot reload with zero downtime - new way
+pm2 startOrReload process.pm2.json --env production
+pm2 show eshop
+```
