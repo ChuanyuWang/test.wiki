@@ -81,6 +81,7 @@
 * https://docs.microsoft.com/en-us/aspnet/ajax/cdn/overview
 * https://www.bootcdn.cn/ (reject .cc .top)
 * http://lib.sinaapp.com/
+* http://cdn.bytedance.com/
 
 ### Map Card
 * [Baidu map name card](http://api.map.baidu.com/mapCard/)
