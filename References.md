@@ -1,6 +1,7 @@
 ### UI Components
 * jQuery
   - [jQuery API documents](https://api.jquery.com/)
+  - [You might not need jQuery](https://youmightnotneedjquery.com/)
 * Bootstrap
   - [Bootstrap v3 documents](https://v3.bootcss.com/)
 * Bootstrap Table
