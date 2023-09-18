@@ -1,7 +1,7 @@
-### Install nodejs
+### Install Node.js
 Refer to [NodeSource Node.js Binary Distributions](https://github.com/nodesource/distributions)
 
-### Upgrade nodejs
+### Upgrade Node.js
 `yum list nodejs`
 `yum info nodejs`
 
