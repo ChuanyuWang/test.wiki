@@ -44,6 +44,7 @@
 * Axios
   - [Axios](https://axios-http.com/)
   - [Axios CN](https://www.axios-http.cn/)
+  - [GitHub](https://github.com/axios/axios)
 
 ### Dependencies
 #### Webpack
