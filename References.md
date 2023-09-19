@@ -41,6 +41,9 @@
 * echarts
   - [echarts](https://echarts.apache.org/zh/index.html)
   - [vue-echarts](https://github.com/ecomfe/vue-echarts/)
+* Axios
+  - [Axios](https://axios-http.com/)
+  - [Axios CN](https://www.axios-http.cn/)
 
 ### Dependencies
 #### Webpack
