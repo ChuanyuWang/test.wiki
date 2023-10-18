@@ -61,6 +61,7 @@
 ### MongoDB
 * [MongoDB community server download](https://www.mongodb.com/try/download/community)
 * [MongoDB Compatibility with Node.js driver](https://www.mongodb.com/docs/drivers/node/current/compatibility/)
+* [Changes in 4.x (and how to migrate!)](https://github.com/mongodb/node-mongodb-native/blob/b50aadca7e5e471283ebaccff5b98c099c57fa55/etc/notes/CHANGES_4.0.0.md#changes-in-4x-and-how-to-migrate)
 * [The MongoDB 3.6 Manual](https://docs.mongodb.com/v3.6/)
 * [MongoDB Node.JS Driver v3.6](https://mongodb.github.io/node-mongodb-native/3.6/)
 * [MongoDB Node.JS Driver v3.7](https://mongodb.github.io/node-mongodb-native/3.7/)
