@@ -54,6 +54,10 @@
 * [log4js-node](https://log4js-node.github.io/log4js-node/layouts.html)
 * [log4js npm](https://www.npmjs.com/package/log4js)
 
+#### Mongoose
+* [mongoose](https://github.com/Automattic/mongoose)
+* [MongoDB Server Version Compatibility](https://mongoosejs.com/docs/compatibility.html#mongodb-server-version-compatibility)
+
 ### PM2
 * [PM2 documents](https://pm2.keymetrics.io/)
 * [npm](https://www.npmjs.com/package/pm2)
