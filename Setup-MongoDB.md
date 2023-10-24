@@ -7,7 +7,8 @@ https://docs.mongodb.com/drivers/node/current/compatibility/
 
 ### How to install MongoDB on CentOS
 Firstly, check the offical installation docs at [link](https://www.mongodb.com/docs/manual/administration/install-community/).
-
+* [Install MongoDB 3.6](https://www.mongodb.com/docs/v3.6/installation/)
+* [Install MongoDB 4.2](https://www.mongodb.com/docs/v4.2/installation/)
 
 By default, MongoDB runs using the mongod user account and uses the following default directories:  
 - `/var/lib/mongo` (the data directory)
