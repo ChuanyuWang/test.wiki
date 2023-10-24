@@ -90,8 +90,7 @@ exit
 **Remember to exit** and re-login with `admin` again before next operations.
 
 ### Create MongoDB users
-Re-start the MongoDB instance with access control as below
-Add property `authorization` in `mongod.cfg` file
+Re-start the MongoDB instance with access control as below. Add property `authorization` in `mongod.cfg` file
 ```
 systemLog:
   destination: "file"
