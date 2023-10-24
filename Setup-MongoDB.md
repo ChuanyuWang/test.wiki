@@ -72,18 +72,9 @@ Run all of the following commands in Command Prompt with “Administrative Privi
 To remove the MongoDB service use the following command:   
 `"C:\Program Files\MongoDB\Server\3.4\bin\mongod.exe" --remove`
 
-### Create MongoDB users
+### Create the very first MongoDB user
+Start MongoDB without access control. In the admin database, add a user with the [userAdminAnyDatabase](https://www.mongodb.com/docs/v3.6/reference/built-in-roles/#userAdminAnyDatabase) role.
 
-Add property `authorization` in `mongod.cfg` file
-```
-systemLog:
-  destination: "file"
-  path: "c:\\data\\log\\mongod.log"
-storage:
-  dbPath: "c:\\data\\db"
-security:
-  authorization: "enabled"
-```
 Create the very first user `admin` which is used to create the other users. Execute `mongo` command:
 ```
 use admin
@@ -96,7 +87,21 @@ db.createUser(
 )
 exit
 ```
-**Remember to exit** and re-login with `admin` again before next operations. It's better to create another user to read and write database. 
+**Remember to exit** and re-login with `admin` again before next operations.
+
+### Create MongoDB users
+Re-start the MongoDB instance with access control as below
+Add property `authorization` in `mongod.cfg` file
+```
+systemLog:
+  destination: "file"
+  path: "c:\\data\\log\\mongod.log"
+storage:
+  dbPath: "c:\\data\\db"
+security:
+  authorization: "enabled"
+```
+Create the 2nd user to actual read/write database. 
 ```
 use admin
 db.auth("admin", "pass")
