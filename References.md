@@ -29,8 +29,8 @@
   - [vue-template-compiler](https://www.npmjs.com/package/vue-template-compiler)
   - [Vue Devtools](https://devtools.vuejs.org/)
 * Vuetify
-  - [Chinese documents](https://vuetifyjs.com/zh-Hans/)
-  - [English documents](https://vuetifyjs.com/en/)
+  - [Chinese documents v2](https://v2.vuetifyjs.com/zh-Hans/getting-started/installation/)
+  - [English documents v2](https://v2.vuetifyjs.com/en/getting-started/installation/)
   - [GitHub](https://github.com/vuetifyjs/vuetify)
   - [npm](https://www.npmjs.com/package/vuetify)
 * Vue Router
