@@ -21,8 +21,8 @@
 * Vue.js
   - [Vue.js v2 Chinese documents](https://v2.cn.vuejs.org/v2/guide/)
   - [Vue.js v2 English documents](https://v2.vuejs.org/v2/guide/)
-  - [Vue.js v3 Chinese documents](https://cn.vuejs.org/)
-  - [Vue.js v3 English documents](https://v3.vuejs.org/)
+  - [Vue.js v3 Chinese documents](https://cn.vuejs.org/guide/introduction.html)
+  - [Vue.js v3 English documents](https://vuejs.org/guide/introduction.html)
   - [GitHub](https://github.com/vuejs/vue)
   - [npm](https://www.npmjs.com/package/vue)
   - [Release notes](https://github.com/vuejs/vue/releases)
