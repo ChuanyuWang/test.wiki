@@ -12,8 +12,7 @@
     1. Input "Host" with Linux server IP, e.g. `10.0.0.9`
     1. Choose "Credentials" from the user credentials just created in above step
     1. Choose "Host Key Verification Strategy" as `Known hosts file Verification Strategy`, refer to [help doc](https://github.com/jenkinsci/ssh-agents-plugin/blob/main/doc/CONFIGURE.md#host-key-verification-strategy)
-1. Update the known_hosts file with below command
+1. Update the known_hosts file with below command. For Jenkins server running on Windows, please also check the known_hosts file from `C:\WINDOWS\system32\config\systemprofile\.ssh\known_hosts`
 ```
-ssh jenkins1@10..0.0.9
+ssh jenkins1@10.0.0.9
 ```
-For Jenkins server running on Windows, please also check the known_hosts file from `C:\WINDOWS\system32\config\systemprofile\.ssh\known_hosts`
