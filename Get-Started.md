@@ -1,7 +1,7 @@
 Follow the below steps to start development on this project
 
 ## Prerequisite
-* [Nodejs](https://nodejs.org/) 12.x with npm - latest
+* [Nodejs](https://nodejs.org/) 16.x with npm - latest
 * [MongoDB](https://www.mongodb.com/) Community Server version - 3.6.x - latest
 
 ## Clone the code
