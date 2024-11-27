@@ -7,7 +7,7 @@ Refer to [NodeSource Node.js Binary Distributions](https://github.com/nodesource
 
 Above two commands help a lot.
 
-- [Installing Node.js via package manager on Enterprise Linux and Fedora](https://nodejs.org/en/download/package-manager/#enterprise-linux-and-fedora)
+- [Installing Node.js via package manager on CentOS, Fedora and Red Hat Enterprise Linux](https://nodejs.org/en/download/package-manager/all#centos-fedora-and-red-hat-enterprise-linux)
 - [Node.js Long-term Support Working Group](https://github.com/nodejs/LTS)
 - [Get yum to install a specific package version](https://www.zulius.com/how-to/yum-install-specific-package-version/)
 - [How to use yum command on CentOS/RHEL](https://www.cyberciti.biz/faq/rhel-centos-fedora-linux-yum-command-howto/)
