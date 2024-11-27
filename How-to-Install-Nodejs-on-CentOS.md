@@ -42,3 +42,5 @@ Complete!
 ```
 **Remember to enable `node` to listen port under 1024**   
 `setcap CAP_NET_BIND_SERVICE+eip /usr/bin/node`
+
+CentOS maintance until June 30, 2024. Continue with [almalinux](https://almalinux.org/zh-hans/) or [Rocky Linux](https://rockylinux.org/).
