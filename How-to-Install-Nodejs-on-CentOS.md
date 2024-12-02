@@ -1,6 +1,8 @@
 ### Install Node.js
 Refer to [NodeSource Node.js Binary Distributions](https://github.com/nodesource/distributions)
 
+Check the MongoDB Compatibility from https://www.mongodb.com/docs/drivers/node/current/compatibility/
+
 ### Upgrade Node.js
 `yum list nodejs`
 `yum info nodejs`
