@@ -35,7 +35,7 @@ index
 |-- /logout
 |-- /api
 |-- /admin
-|-- /bqsq
+|-- /cockpit
 |-- /mygirl
 |-- /t/:tenant
     |-- /booking
