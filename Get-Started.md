@@ -16,7 +16,7 @@ module.exports = {
 ```
 * Run below commands under the Git root folder
 ```
-npm install --registry=https://registry.npm.taobao.org
+npm install --registry=https://registry.npmmirror.com
 bower install
 npm run dev
 ```
