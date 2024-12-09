@@ -38,7 +38,6 @@ index
 |-- /cockpit
 |-- /mygirl
 |-- /t/:tenant
-    |-- /booking
     |-- /course
         |-- /
         |-- /:courseID
