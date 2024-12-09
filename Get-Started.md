@@ -47,12 +47,17 @@ index
         |-- /class/:classID
         |-- /member
         |-- /member/:memberID
-        |-- /opportunity
         |-- /statistics
         |-- /setting
+        |-- /booking
         |-- /mybooking
         |-- /myreadbooks
         |-- /trial
+        |-- /finance
+        |-- /contract/create
+        |-- /contract/:contractID
+        |-- /app (TBD)
+        |-- /poster (TBD)
 ```
 
 ### Logging
