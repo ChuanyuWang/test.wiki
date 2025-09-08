@@ -102,6 +102,9 @@
 * [Chai](https://www.chaijs.com/)
 * [supertest](https://www.npmjs.com/package/supertest)
 
+### GitHub Proxy
+* [GitHub加速](https://gh-proxy.com/)
+
 ### Tools
 * [CDN云观测](https://cdn.chinaz.com/)
 * [CDN Trace](https://www.17ce.com/cdn)
