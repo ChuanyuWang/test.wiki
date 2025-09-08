@@ -40,4 +40,4 @@ npm install --registry=https://registry.npmmirror.com
 ## Github
 How to accelerate accessing Github within China? 
 * Option A: Use https://github.zhlh6.cn/ to generate your own git ssh link.
-* Option B: Use https://gh-proxy.com/ to generate your own git clone link.
+* Option B: Use https://gh-proxy.com/ to generate your own git clone link. (VPN required)
