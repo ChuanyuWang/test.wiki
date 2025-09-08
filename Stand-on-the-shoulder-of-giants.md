@@ -34,7 +34,7 @@ This project is initialized from [express generator](https://github.com/petecoop
 
 ### Leverage Taobao registryto speed up download
 ```
-npm install --registry=https://registry.npm.taobao.org
+npm install --registry=https://registry.npmmirror.com
 ```
 
 ## Github
